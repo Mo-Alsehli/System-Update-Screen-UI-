@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appsystem_updated_screen_FILE /home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/appsystem_updated_screen)
+set(__QT_DEPLOY_TARGET_appsystem_updated_screen_TYPE EXECUTABLE)

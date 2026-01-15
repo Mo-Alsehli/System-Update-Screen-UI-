@@ -1,0 +1,14 @@
+-rootPath
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen
+-cmake-output
+-output-file
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/qml_imports/appsystem_updated_screen_build.cmake
+-importPath
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/system_updated_screen
+-importPath
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug
+-importPath
+/home/mmagdi/Qt/6.9.2/gcc_64/qml
+-qrcFiles
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/rcc/qmake_system_updated_screen.qrc
+/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/rcc/appsystem_updated_screen_raw_qml_0.qrc

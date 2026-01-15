@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/system_updated_screen">
+    <file alias="qmldir">/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/system_updated_screen/qmldir</file>
+  </qresource>
+</RCC>
+

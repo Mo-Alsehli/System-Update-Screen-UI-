@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/system_updated_screen/">
+    <file alias="Main.qml">/home/mmagdi/workspace/QT6_Projects/system_updated_screen/Main.qml</file>
+  </qresource>
+</RCC>
+
