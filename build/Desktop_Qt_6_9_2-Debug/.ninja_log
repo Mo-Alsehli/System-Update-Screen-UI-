@@ -104,3 +104,16 @@
 127	147	1768488084866613277	CMakeFiles/appsystem_updated_screen.dir/build/Desktop_Qt_6_9_2-Debug/.qt/rcc/qrc_appsystem_updated_screen_raw_qml_0.cpp.o	d00133c68118c3a7
 126	1894	1768488084865613255	CMakeFiles/appsystem_updated_screen.dir/build/Desktop_Qt_6_9_2-Debug/.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp.o	33b1b560d575ccb7
 1894	2245	1768488086633651310	appsystem_updated_screen	bd396a413a4b2d84
+8	15	1768643254076844769	.qt/appsystem_updated_screen_qml.txt	c8b27584471a92b1
+8	15	1768643254076844769	/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/appsystem_updated_screen_qml.txt	c8b27584471a92b1
+9	104	1768643254166142719	.qt/qml_imports/appsystem_updated_screen_build.cmake	d706b058bf0b24a4
+9	104	1768643254166142719	/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/qml_imports/appsystem_updated_screen_build.cmake	d706b058bf0b24a4
+105	111	1768643254172360094	.qt/rcc/qrc_appsystem_updated_screen_raw_qml_0.cpp	852ef674e0f1a121
+105	111	1768643254172360094	/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.qt/rcc/qrc_appsystem_updated_screen_raw_qml_0.cpp	852ef674e0f1a121
+104	169	1768643254227358919	.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp	75cd98157a4a3a87
+104	169	1768643254227358919	.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp.aotstats	75cd98157a4a3a87
+104	169	1768643254227358919	/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp	75cd98157a4a3a87
+104	169	1768643254227358919	/home/mmagdi/workspace/QT6_Projects/system_updated_screen/build/Desktop_Qt_6_9_2-Debug/.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp.aotstats	75cd98157a4a3a87
+169	221	1768643254232444179	CMakeFiles/appsystem_updated_screen.dir/build/Desktop_Qt_6_9_2-Debug/.qt/rcc/qrc_appsystem_updated_screen_raw_qml_0.cpp.o	d00133c68118c3a7
+169	1954	1768643254231358834	CMakeFiles/appsystem_updated_screen.dir/build/Desktop_Qt_6_9_2-Debug/.rcc/qmlcache/appsystem_updated_screen_Main_qml.cpp.o	33b1b560d575ccb7
+1954	2334	1768643256016321133	appsystem_updated_screen	bd396a413a4b2d84

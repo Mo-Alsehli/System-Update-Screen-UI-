@@ -3,10 +3,8 @@ import QtQuick.Controls
 import QtQuick.Effects // Requires Qt 6.5+
 
 Window {
-    width: 800
-    height: 600
     visible: true
-    title: "System Update"
+    title: "System Updated Version"
     color: "#0f0f12" // Deep dark background
     visibility: "Maximized"
 
